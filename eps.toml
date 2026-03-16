@@ -1,0 +1,18 @@
+[package]
+name        = "eps_skills"
+version     = "0.1.0"
+description = "Claude Code slash command skills for the EPS ecosystem — semver-bump, epc-release, note, and todo."
+authors     = ["Slam-Dunk-Software"]
+license     = "MIT"
+repository  = "https://github.com/Slam-Dunk-Software/eps_skills"
+
+[eps]
+type = "tool"
+
+[skills]
+files = [
+    "skills/semver-bump.md",
+    "skills/epc-release.md",
+    "skills/note.md",
+    "skills/todo.md",
+]
