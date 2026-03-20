@@ -1,6 +1,6 @@
 [package]
 name        = "eps_skills"
-version     = "0.1.0"
+version     = "0.1.1"
 description = "Claude Code slash command skills for the EPS ecosystem — semver-bump, epc-release, note, and todo."
 authors     = ["Slam-Dunk-Software"]
 license     = "MIT"
