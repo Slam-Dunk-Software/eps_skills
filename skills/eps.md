@@ -12,7 +12,7 @@ Key files to read for general EPS help:
 - `adr/0003-eps-manifest-format.md` — eps.toml manifest reference
 - `concepts/customize-md.md` — how CUSTOMIZE.md works
 - `concepts/ports.md` — extension points (ports)
-- `concepts/seasonings.md` — portable implementation patterns
+- `concepts/mods.md` — portable implementation patterns
 
 If $ARGUMENTS is provided, focus on whatever the user asked about.
 
