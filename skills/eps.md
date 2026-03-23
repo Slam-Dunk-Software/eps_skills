@@ -8,7 +8,7 @@ This will show the installed version directory (e.g. `0.1.0`). Read from:
 
 Key files to read for general EPS help:
 - `concepts/what-is-eps.md` — what EPS is and the philosophy behind it
-- `guides/getting-started.md` — full onboarding: install epm, epc, deploy shell, access from phone
+- `guides/getting-started.md` — full onboarding: install epm, deploy shell, access from phone
 - `adr/0003-eps-manifest-format.md` — eps.toml manifest reference
 - `concepts/customize-md.md` — how CUSTOMIZE.md works
 - `concepts/ports.md` — extension points (ports)
