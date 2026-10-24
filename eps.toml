@@ -17,4 +17,5 @@ files = [
     "skills/semver-bump.md",
     "skills/note.md",
     "skills/todo.md",
+    "skills/blueprint.md",
 ]
